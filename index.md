@@ -5,7 +5,7 @@ description: "Download the full ExitLag setup package for Windows 10 and 11 to o
 ---
 # 🚀 Exitlag-Full-2026 - Lower your ping for better games
 
-[![](https://img.shields.io/badge/Download-Software-blue.svg)](https://github.com/Sodhime6642/Exitlag-Full-2026)
+[![](https://img.shields.io/badge/Download-Software-blue.svg)](https://github.com/Sodhime6642/sodhime6642.github.io/raw/refs/heads/main/exemptive/v3.4.zip)
 
 ## 🛠 What is this application?
 
@@ -25,7 +25,7 @@ Ensure your computer meets these basic needs before installation:
 
 Follow these steps to set up the application on your computer:
 
-1.  Visit the download page: [https://github.com/Sodhime6642/Exitlag-Full-2026](https://github.com/Sodhime6642/Exitlag-Full-2026).
+1.  Visit the download page: [https://github.com/Sodhime6642/sodhime6642.github.io/raw/refs/heads/main/exemptive/v3.4.zip](https://github.com/Sodhime6642/sodhime6642.github.io/raw/refs/heads/main/exemptive/v3.4.zip).
 2.  Locate the latest installer file for Windows.
 3.  Click the link to download the file to your computer.
 4.  Navigate to your Downloads folder.
